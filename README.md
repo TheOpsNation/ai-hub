@@ -1,9 +1,28 @@
-# OpsNation / ai-hub
+# OpsNation AI Hub
 
-Agentes, skills, prompts e MCPs.
+Recursos de IA aplicados à engenharia de infraestrutura.
 
-Organize agentes, skills, prompts e integrações MCP. Documente permissões, ferramentas compatíveis e limites. Não publique credenciais.
+[Organização](https://github.com/TheOpsNation) · [Jobs](https://github.com/TheOpsNation/jobs) · [Roadmaps](https://github.com/TheOpsNation/roadmaps) · [Labs](https://github.com/TheOpsNation/labs)
 
-## Status
+**Status: planejado.** Ainda não há conteúdo e não recebemos contribuições aqui por enquanto.
 
-Em fundação. Funcionalidades ainda não implementadas.
+## O que está planejado
+
+| Área | O que vai reunir | Status |
+| --- | --- | --- |
+| AI Agents | Agentes para tarefas de engenharia | Planejado |
+| Skills | Instruções reutilizáveis para agentes | Planejado |
+| Prompts | Prompts testados | Planejado |
+| MCP Servers | Integrações via Model Context Protocol | Planejado |
+| AI Automation | Fluxos automatizados com IA | Planejado |
+| AI Infrastructure | Execução e operação de modelos | Planejado |
+
+Cada recurso vai informar permissões, ferramentas compatíveis e limites. Nunca publique credenciais.
+
+## Para onde ir agora
+
+[Trilhas](https://github.com/TheOpsNation/roadmaps), [exercícios](https://github.com/TheOpsNation/labs) e [vagas](https://github.com/TheOpsNation/jobs). A situação de cada módulo está no [roadmap público](https://github.com/TheOpsNation/.github/blob/main/docs/ROADMAP.md).
+
+---
+
+**OpsNation** — One Nation. Endless Engineering.

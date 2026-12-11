@@ -4,7 +4,7 @@ Recursos de IA aplicados à engenharia de infraestrutura.
 
 [Organização](https://github.com/TheOpsNation) · [Jobs](https://github.com/TheOpsNation/jobs) · [Roadmaps](https://github.com/TheOpsNation/roadmaps) · [Labs](https://github.com/TheOpsNation/labs)
 
-**Status: planejado.** Ainda não há conteúdo e não recebemos contribuições aqui por enquanto.
+**Status: planejado e congelado.** Ainda não há conteúdo e não recebemos contribuições aqui por enquanto.
 
 ## O que está planejado
 
